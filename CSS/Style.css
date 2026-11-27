@@ -41,8 +41,9 @@ a {
 }
 
 .marcellus-regular {
-    font-family: "Marcellus", serif !important;
-    font-weight: 700;
+  font-family: "Marcellus", serif;
+  font-weight: 400;
+  font-style: normal;
 }
 
 
