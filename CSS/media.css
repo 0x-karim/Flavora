@@ -1,0 +1,358 @@
+/** sm-Screen **/
+@media screen and (min-width: 576px) {
+    main .container .row .floating-card {
+        position: absolute !important;
+    }
+
+    #menu .container #pills-tabContent .tab-pane .row .inner-item .card {
+        min-height: 171px;
+    }
+
+    #menu .container #pills-tabContent .tab-pane .row .inner-item .card .card-img {
+        height: inherit;
+        width: 140px !important;
+        border-top-right-radius: 0px;
+        border-bottom-right-radius: 0px;
+        border-bottom-left-radius: inherit;
+    }
+
+    .testimonials .container {
+        padding-inline: 12px;
+    }
+
+    .gallery .container .gallery-pills .gallery-item .gallery-link {
+        padding: 7.2px 16px;
+    }
+}
+
+/** md-Screen **/
+@media screen and (min-width: 768px) {
+    .main-carousel .carousel-inner .carousel-item .container .carousel-caption h5 {
+        font-size: 4rem;
+    }
+
+    #menu .container #pills-tab {
+        border-bottom-width: 2px;
+    }
+
+    #menu .container #pills-tab .nav-item {
+        border-bottom-width: 0px;
+        font-size: 15px;
+    }
+
+    .nav-pills .nav-link {
+        padding: 14px 28px;
+    }
+
+    #menu .container .best-meal .row .inner-item .card .card-img {
+        height: inherit;
+        width: 245px !important;
+        border-top-right-radius: 0px;
+        border-bottom-left-radius: inherit;
+    }
+
+    button.carousel-control-next,
+    button.carousel-control-prev {
+        top: 90%;
+    }
+
+    button.carousel-control-prev {
+        left: 33%;
+    }
+
+    button.carousel-control-next {
+        right: 33%;
+    }
+
+    .carousel-indicators {
+        margin-bottom: 10px;
+    }
+
+    .testimonials .container .review-carousel .carousel-inner {
+        height: 396px;
+    }
+
+    .testimonials .container .review-carousel .carousel-inner .carousel-item .review-box .review-card {
+        flex-direction: row !important;
+    }
+
+    .testimonials .container .review-carousel .carousel-inner .carousel-item .review-box .review-card .review-head {
+        width: 33.5% !important;
+        border-top-right-radius: 0;
+        border-bottom-left-radius: inherit;
+    }
+
+    .testimonials .container .review-carousel .carousel-inner .carousel-item .review-box .review-card .review-content {
+        width: 59% !important;
+        padding-inline: 8px;
+    }
+
+    .testimonials .container .review-carousel .carousel-inner .carousel-item .review-box .review-card .review-content .review-text {
+        font-size: 17px;
+    }
+
+    .testimonials .container .review-carousel .carousel-inner .carousel-item .review-box .review-card .review-content .review-footer {
+        flex-direction: row !important;
+    }
+
+    .book_a_table .container .booking .main-table .table-img {
+        height: 392px;
+    }
+
+    .book_a_table .container .booking .main-table .rat-flage,
+    .book_a_table .container .booking .main-table .customer-flage {
+        padding: 14px 20px;
+    }
+
+    .book_a_table .container .booking .book-form .form-content {
+        padding: 32px 24px;
+    }
+
+    .location .row .address .address-inner,
+    .location .row .call-num .call-num-inner,
+    .location .row .schedule .schedule-inner {
+        min-height: 310.5px;
+    }
+
+    .events .container .offer .offer-details .offer-title {
+        font-size: 38px;
+        line-height: 46px;
+    }
+
+    .events .container .offer .offer-details .offer-desc {
+        width: 520px;
+        font-size: 18px;
+        line-height: 31px;
+    }
+
+    .gallery .container .gallery-pills .gallery-item .gallery-link {
+        font-size: 17px;
+    }
+
+    .gallery .container .gallery-content>.tab-pane .gallery-row {
+        column-count: 2;
+    }
+
+    .contact .container .contact-details .contact-form .contact-inner {
+        padding: 32px !important;
+    }
+
+    .contact .container .contact-details .contact-form .contact-inner>form .form-confirm {
+        width: auto !important;
+    }
+}
+
+/** lg-Screen **/
+@media screen and (min-width: 992px) {
+    .navbar .container .navbar-collapse ul.navbar-nav {
+        background-color: transparent;
+        padding: 0;
+    }
+
+    main .container .row .floating-card {
+        bottom: 125px;
+        padding: 20px 28px;
+    }
+
+    main .container .row .floating-card>p:not(.marcellus) {
+        font-size: 14px;
+        font-weight: 500;
+    }
+
+    #menu .container .best-meal .row .inner-item .card .card-img {
+        width: 180px !important;
+        min-height: 285px;
+    }
+
+    button.carousel-control-next,
+    button.carousel-control-prev {
+        top: 90%;
+    }
+
+    button.carousel-control-prev {
+        left: 37%;
+    }
+
+    button.carousel-control-next {
+        right: 37%;
+    }
+
+    .testimonials .container .review-carousel .carousel-inner {
+        width: 776px;
+        height: 380px;
+        margin-inline: auto;
+    }
+
+    .chefs .container .chefs-list .leader .chef-item .card .card-img {
+        width: 467.9px;
+        border-top-right-radius: 0;
+        border-bottom-right-radius: 0;
+        border-bottom-left-radius: inherit;
+    }
+
+    .chefs .container .chefs-list .leader .chef-item .card .card-body {
+        width: 467.2px;
+    }
+
+    .book_a_table .container .booking .main-table .table-img {
+        height: 512px;
+    }
+
+    .book_a_table .container .booking .book-form .form-content {
+        padding: 40px 32px;
+        margin-top: 0px;
+    }
+
+    .location .row .address .address-inner,
+    .location .row .call-num .call-num-inner,
+    .location .row .schedule .schedule-inner {
+        min-height: 374.5px;
+        padding: 40px;
+    }
+
+    .events .container .offer .offer-details .offer-title {
+        font-size: 48px;
+        line-height: 58px;
+    }
+
+    .events .container .offer .offer-details .offer-desc {
+        width: auto;
+    }
+
+    .events .container .offer .offer-img .offer-rate {
+        border: 1px solid color-mix(in srgb, #D0D0D0, transparent 90%);
+        box-shadow: 0 8px 24px color-mix(in srgb, #D0D0D0, transparent 85%);
+        bottom: -20px;
+        left: -20px;
+        border-top-left-radius: 16px !important;
+        border-bottom-right-radius: 16px !important;
+    }
+
+    .events .container .revision .impact .revision-inner,
+    .events .container .revision .operation .operation-inner {
+        height: 477px;
+    }
+
+    .gallery .container .gallery-content>.tab-pane .gallery-row {
+        column-count: 3;
+    }
+
+    .contact .container .contact-details .contact-form .contact-inner {
+        padding: 40px !important;
+    }
+
+    .contact .container .contact-details .contact-data .row-data .map-fram {
+        height: 298px;
+    }
+}
+
+/** xl-Screen **/
+@media screen and (min-width: 1200px) {
+    main .container .row .floating-card {
+        bottom: 65px;
+    }
+
+    #menu .container .best-meal .row .inner-item .card .card-img {
+        width: 207px !important;
+        min-height: 240px;
+    }
+
+    button.carousel-control-next,
+    button.carousel-control-prev {
+        top: 86%;
+    }
+
+    button.carousel-control-prev {
+        left: 39%;
+    }
+
+    button.carousel-control-next {
+        right: 39%;
+    }
+
+    .carousel-indicators {
+        margin-bottom: 30px;
+    }
+
+    .testimonials .container .review-carousel .carousel-inner {
+        width: 958px;
+        height: 405px;
+    }
+
+    .testimonials .container .review-carousel .carousel-inner .carousel-item .review-box .review-card .review-content {
+        padding-block: 48px;
+        padding-inline: 0px;
+    }
+
+    .chefs .container .chefs-list .leader .chef-item .card .card-img {
+        width: 559.7px;
+    }
+
+    .chefs .container .chefs-list .leader .chef-item .card .card-body {
+        width: 557.2px;
+        padding: 40px;
+    }
+
+    .chefs .container .chefs-list .leader .chef-item .card .card-body .card-desc {
+        width: 404.3px;
+    }
+
+    .location .row .address .address-inner,
+    .location .row .call-num .call-num-inner,
+    .location .row .schedule .schedule-inner {
+        min-height: 352.5px;
+    }
+
+    .events .container .offer .offer-details .offer-desc {
+        width: 520px;
+    }
+
+    .contact .container .contact-details .contact-data .row-data .map-fram {
+        height: 275.5px;
+    }
+}
+
+/** xxl-Screen **/
+@media screen and (min-width: 1400px) {
+    main .container .row .floating-card {
+        bottom: -5px;
+    }
+
+    button.carousel-control-next,
+    button.carousel-control-prev {
+        top: 88%;
+    }
+
+    button.carousel-control-prev {
+        left: 41%;
+    }
+
+    button.carousel-control-next {
+        right: 41%;
+    }
+
+    .carousel-indicators {
+        margin-bottom: 20px;
+    }
+
+    #menu .container .best-meal .row .inner-item .card .card-img {
+        width: 245px !important;
+    }
+
+    .testimonials .container .review-carousel .carousel-inner {
+        width: 1076px;
+    }
+
+    .testimonials .container .review-carousel .carousel-inner .carousel-item .review-box .review-card {
+        height: 321px;
+    }
+
+    .testimonials .container .review-carousel .carousel-inner .carousel-item .review-box .review-card .review-content {
+        padding-inline: 0;
+    }
+
+    .chefs .container .chefs-list .leader .chef-item .card .card-img,
+    .chefs .container .chefs-list .leader .chef-item .card .card-body {
+        width: 647.2px;
+    }
+}
