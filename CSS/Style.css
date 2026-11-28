@@ -41,7 +41,7 @@ a {
 }
 
 .marcellus-bold {
-    font-family: "Marcellus", serif;
+    font-family: "Marcellus", serif !important;
     font-weight: 700;
 }
 
